@@ -12,5 +12,5 @@ Children need a way to explore sounds and become familiar with them in a fun way
 1. High audio quality
 2. Ability to hide the apparatus in a toy
 
-# Future Features
+## Future Features
 Should time allow, I will add a feature that allows the user to modulate their voice in real-time. Also, I will add a volume feature for a more accessible experience. Another feature is turning on an LED when the device is recording.
