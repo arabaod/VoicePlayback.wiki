@@ -49,6 +49,8 @@ These instructions may differ by version or if you have decided to use a differe
 ## Using the Night Light
 After installation and applying power to the Arduino, the LED should automatically be on, but dim. You can activate dark mode by covering the photoresistor with any opaque object which will brighten the LED. In dark mode, you can begin to wrap the flex sensor to adjust the brightness.
 
+## Power Reduction Techniques
+
 ## Source Material / Credits
 Here is a site that introduces the flex sensor and some beginning code to get you started.
 Link: https://lastminuteengineers.com/flex-sensor-arduino-tutorial/#:~:text=Connecting%20a%20flex%20sensor%20to,resistor%20and%20the%20flex%20sensor.
