@@ -10,7 +10,7 @@ This project is a device that can play audio from memory. It is built with an Ar
 Children's toys are just becoming too expensive these days and yet, their need for development and sonic entertainment has yet to decrease. If the bank account is hurting is time to get creative, provided that the child is old enough to understand electricity and has the mobility skills to push buttons. The playback toy provides an extremely cheap way to play audio to soothe or excite your child.
 
 ## Discoveries
-
+RC Filter - explain what it does - insert pic
 During the development of this project, I noticed that the photoresistor naturally increases its resistance in the dark which turned the LED off which was the opposite of what I wanted. To reverse the effect, I switched the position of the photoresistor on a voltage divider.
 
 ![image](https://user-images.githubusercontent.com/89606106/230819907-536d9c49-3027-49b1-a75f-3c756ead0d1e.png)
