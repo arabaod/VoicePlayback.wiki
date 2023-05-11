@@ -1,16 +1,16 @@
-# Voice Modulator Toy
+# Playback Toy
 **Mission:** To bring children joy and foster curiosity about sounds because learning about sounds at a young age allows a child to learn awareness of sonic patterns that may boost language learning skills and future reading and writing skills
 
+**WARNING! THIS PROJECT INVOLVES SOLDERING. PLEASE USE SAFETY GEAR WHEN HANDLING EXTREMEM TEMPERATURES AND ELECTRICAL TOOLS.**
+
 ## Description
-This project is a night night with a flex sensor to adjust the sensitivity of the light while it is on. It is bulit with an Arduino microcontroller, a photoresistor, a LED, and a flexible sensor. The fully formed design is where the flex sensor would be wrapped aorund a knob that increase or decrease the resistance to the LED. It gives people a chance to decide how much light they or their child wants at night without being blinded. The sensitivity of the "knob" depends on the capabilities of the flex sensor.
+This project is a device that can play audio from memory. It is built with an Arduino microcontroller, a MAX4466 microphone chip with adjustable gain, a microSD card reader chip, a microSD formatted with FAT32, a female audio jack with USB connecter, 1 1k ohm resistor, 2 10k ohm resistors, 1 10 uF capacitor, 2 push buttons, and connecting wires. The songs will come from the microSD storage. This is a simple project that serves as a prototype for wiring that can be stuffed inside a teddy bear to entertain young children.
 
 ## The Problem
-Having been involved with very young children, siblings and cousins, putting them to sleep can be tricky. Especially with night anxiety, it can be hard for children to feel safe at night. However, while it is nice to always cater to children. Night lights can be jarring when walking around in the house at night, disrupting your sleepiness when you quickly want to enjoy a midnight snack in the dark in peace. Studies show that night lights can also be helpful for baby brain development.
-
-## Why?
-Night lights can be annoying and can be blinding in small spaces. Adults should not have to sacrifice their ability to sleep at night for their child's ability to sleep. Night lights are only affective when the child is awake. After the child falls asleep, the light burns wasted energy.
+Children's toys are just becoming too expensive these days and yet, their need for development and sonic entertainment has yet to decrease. If the bank account is hurting is time to get creative, provided that the child is old enough to understand electricity and has the mobility skills to push buttons. The playback toy provides an extremely cheap way to play audio to soothe or excite your child.
 
 ## Discoveries
+
 During the development of this project, I noticed that the photoresistor naturally increases its resistance in the dark which turned the LED off which was the opposite of what I wanted. To reverse the effect, I switched the position of the photoresistor on a voltage divider.
 
 ![image](https://user-images.githubusercontent.com/89606106/230819907-536d9c49-3027-49b1-a75f-3c756ead0d1e.png)
@@ -20,10 +20,12 @@ The above schematic shows a voltage divider. Ignore the resistor, R5. At first, 
 Explore this concept more at this link: https://electronics.stackexchange.com/questions/101085/reversing-a-photoresistor
 
 ## Challenges
+soldering
 I encountered issues with the consistency in the LED brightness due to the resistor I used for the flex sensor. I used a 1M ohm resistor (due to availability) instead of the 47k ohm resistor that is suggested for use. So, when the photoresistor senses low light and the LED goes bright, the LED either stays bright or becomes very dim. The adjustment process is very abrupt. Also, there is a delay between sensing dark mode and light mode. Patience is key. Another obstacle was trying to break down the Arduino analogRead function to low level C language that can be read by avrdude.
 
 ## Future Features
-I hope to add an outer casing and more LEDs to make the night light more enticing to a younger audience.
+a button swithcer so that it is easier for younger fingers to switch between play mode and playback mode
+as well as record audio and play it back at a higher pitch
 
 ## Installation Instructions w/AVR Toolchain
 Please follow the instructions on the following link to download and install the AVRDUDE to your OS, perferably a Windows system for ease of use.
