@@ -11,7 +11,8 @@ Children's toys are just becoming too expensive these days and yet, their need f
 
 ## Discoveries
 RC Filter - explain what it does - insert pic
-During the development of this project, I noticed that the photoresistor naturally increases its resistance in the dark which turned the LED off which was the opposite of what I wanted. To reverse the effect, I switched the position of the photoresistor on a voltage divider.
+ezbutton library -debouncing with arrays: https://arduinogetstarted.com/faq/how-to-debounce-for-multiple-buttons \
+
 
 ![image](https://user-images.githubusercontent.com/89606106/230819907-536d9c49-3027-49b1-a75f-3c756ead0d1e.png)
 
