@@ -48,8 +48,8 @@ avr-objcopy -V
 
 These instructions may differ by version or if you have decided to use a different microcontroller than an Arduino UNO Rev 3.
 
-## Using the Night Light
-After installation and applying power to the Arduino, the LED should automatically be on, but dim. You can activate dark mode by covering the photoresistor with any opaque object which will brighten the LED. In dark mode, you can begin to wrap the flex sensor to adjust the brightness.
+## REMEMBER!
+Go back to the original code version and Uncomment #define buffSize 128 AND #define ENABLE_RECORDING in pcmConfig.h
 
 ## Power Reduction Techniques
 
